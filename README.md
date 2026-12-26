@@ -42,6 +42,12 @@ At 1.75M steps, split by goal height (293 episodes, skipping those already solve
 | Within 5 cm of the resting height (a push is enough) | 136 | 0.88 | 0% |
 | Higher (needs a lift) | 157 | 0.00 | 0% |
 
+| Success: low goal, cube pushed to it | Failure: goal about 12 cm above the cube's resting height |
+|---|---|
+| ![The arm pushes the cube across the table to the goal](assets/episode_success.gif) | ![The arm hovers above the table and never reaches the cube](assets/episode_fail.gif) |
+
+*1.75M checkpoint, evaluation seeds 5 and 9. The cube and the goal marker are both drawn as green cubes.*
+
 ## Limitations
 
 - All pick-and-place results come from one training seed, so variation between seeds is unknown. The Push seeds varied widely, and even the two unnormalized pick-and-place runs, with the same seed and settings, followed different curves.
